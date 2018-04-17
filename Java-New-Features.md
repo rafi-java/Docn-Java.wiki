@@ -79,7 +79,7 @@ The introduction of lambdas required coordinated changes in the language, librar
 
 A lambda function consists of optional parameters, the arrow token, and the body:
 
-LambdaParameters -> LambdaBody
+`LambdaParameters -> LambdaBody`
 
 * LambdaParameters are parameters to the lambda function passed within opening parenthesis "(" and closing parenthesis ")". When more than one parameter is passed, they are separated by commas.
 
