@@ -9,6 +9,11 @@ Optional acts as a container. It holds the reference and provides a method to te
 
 * if(Optional.ispresent()) `if the caller forgets to do that check, it gives you a NoSuchElement exception.`
 
+* Optional is like a warning bell. Rather than nulls coming silently, with the Optional API, developers can warn Java developers abt the null.
+
+* Optional does not remove the null pointer exception — it warns callers to handle the absent scenarios.
+
+* The Optional class doesn’t have any public constructor. To create an optional, you have to use `Optional.of(object)` or `Optional.ofNullable(object)`. You use the `first one if the object is never`, ever null. The `second one is used for nullable objects.`
 
 ## Code Example 
     public class OptionalTest {
