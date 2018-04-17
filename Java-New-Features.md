@@ -81,19 +81,25 @@ A lambda function consists of optional parameters, the arrow token, and the body
 
 `LambdaParameters -> LambdaBody`
 
-* LambdaParameters are parameters to the lambda function passed within opening parenthesis "(" and closing parenthesis ")". When more than one parameter is passed, they are separated by commas.
+* LambdaParameters are `parameters to the lambda function `passed within opening parenthesis "(" and closing parenthesis ")". When more than one parameter is passed, they are separated by commas.
 
-* To support lambdas, Java has introduced a new operator “->”, also known as lambda operator or arrow operator. This arrow operator is required because we need to syntactically separate the parameter from the body. 
+* To support lambdas, Java has introduced a `new operator “->”,` also known as lambda operator or arrow operator. This arrow operator is required because we need `to syntactically separate the parameter from the body`. 
 
-* LambdaBody can be an expression or a block. The body could consist of single statement (in that case no explicit curly braces defining a block are required); such a lambda body is known as  an "expression lambda." If there are many statements in a lambda body, they need to be in a block of code; such a lambda body is known as "block lambda."
+* LambdaBody can be an expression or a block. The` body could consist of single statement` (in that case no explicit curly braces defining a block are required); such a lambda body is known as  an `"expression lambda."` If there are `many statements in a lambda body`, they need to be in a block of code; such a lambda body is known as `"block lambda."`
 
 ### Type Inference
 The compiler performs type inference for lambda expressions:
 
-* The compiler infers the types of the parameters if you do not specify the parameter types in a lambda function definition. When you specify the type of parameters, you need to either specify all or none, or else you will get a compiler error.
+* The `compiler infers the types of the parameters` if you do not specify the parameter types in a lambda function definition. When you specify the type of parameters, you need to `either specify all or none`, or else you will get a compiler error.
 
-* You can omit the parenthesis if there is only one parameter. But in this case, you cannot provide the type explicitly. You should leave it to the compiler to infer the type of that single parameter.
+* You can `omit the parenthesis if there is only one parameter`. But in this case, you cannot provide the type explicitly. You should leave it to the compiler to infer the type of that single parameter.
 
 * The return type of the lambda function is inferred from the body. If any of the code in the lambda returns a value, then all the paths should return a value, or else you will get a compiler error.
 
+* Empty parenthesis if no params () -> {methodBody};
 
+EX: 
+* `(int x) -> x + x`
+* `x -> x % x`
+* `() -> 7`
+* `(int arg1, int arg2) -> (arg1 + arg2) / (arg1 – arg2)`
