@@ -1,4 +1,4 @@
-Repository initially captures all concepts related to new features in Java
+``Repository initially captures all concepts related to new features in Java
 
 ## Functional Interfaces
 A functional interface specifies only one abstract method. Since functional interfaces specify only one abstract method, they are sometimes known as Single Abstract Method (SAM) types or interfaces.
@@ -10,15 +10,15 @@ It is a recommended practice to provide @FunctionalInterface to functional inter
 Note: Functional interfaces can take generic parameters, as in the Comparator<T> and Callable<T> interfaces in the above examples.
 
 `
- @FunctionalInterface
+` @FunctionalInterface`
 
-  public interface IntConsumer {
-     void accept(int value);
-     default IntConsumer andThen(IntConsumer after) {
-        Objects.requireNonNull(after);
-        return (int t) -> { accept(t); after.accept(t); };
-     }
-  }
+  `public interface IntConsumer {`
+     `void accept(int value);`
+     `default IntConsumer andThen(IntC``onsumer after) {`
+        `Objects.requireNonNull(after);`
+        `return (int t) -> { accept(t); after.accept(t); };`
+     `}`
+  `}`
 `
 
 ## Methods From Object Class in Functional Interfaces
