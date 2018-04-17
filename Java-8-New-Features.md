@@ -129,8 +129,7 @@ It is through the `single abstract method inside the LambdaFunction interface: *
 
 * The next statement `lambdaFunction.call(); invokes the lambda function`. As a result of this function call, “Hello world” is printed on the console.
 
-# EXAMPLE CODE SNIPPETS
-
+# EXAMPLE CODE PATH
 
 _**OLD STYLE**_
 <pre><code>public class LambdaDemo {
@@ -205,3 +204,10 @@ Printer printer = () -> System.out.println(anyThing);
 * variable passing v/s behaviour passing
 * calling already defined method v/s defining a method and passing it for calling
 
+# CODE SNIPPETS (LAMDAS)
+        ProcessHandle.allProcesses().filter(p - > p.info().command().isPresent()).limit(4).forEach((process) - > {
+            System.out.println("Process id : " + process.pid());
+            ///Rest of code implen here
+        });
+* .filter(p - > p.info().command().isPresent()).limit(4) - filters the processes (isPresent)
+* .limit(4) - limits number of processes ??
