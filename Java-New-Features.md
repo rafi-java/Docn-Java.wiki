@@ -64,7 +64,8 @@ interface LambdaFunction {
     void tmp(int a); //abstract method 
 }
 </code></pre>
-//
+
+// Functional interface has one abstract method which is implemented as lamda function and assgined below, and invoked.
 <pre><code>
    public static void lamda() {
         LambdaFunction lambdaFunction = (int a) -> System.out.println("Hello world: "+ a);
