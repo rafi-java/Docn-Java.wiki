@@ -15,6 +15,19 @@ Optional acts as a container. It holds the reference and provides a method to te
 
 * The Optional class doesn’t have any public constructor. To create an optional, you have to use `Optional.of(object)` or `Optional.ofNullable(object)`. You use the `first one if the object is never`, ever null. The `second one is used for nullable objects.`
 
+## Using isPresent() and get()
+Doing something when the value is present
+
+
+     public void workWithFirstStringInDB() {
+      DBConnection dB = new DBConnection();
+      Optional<String> first = dB.getFirstString();
+       if(first.isPresent()) {
+          String value = first.get(); 
+          //... 
+       }
+    }
+
 ## Code Example 
     public class OptionalTest {
     private static List <String> nameList = new ArrayList <String> ();
