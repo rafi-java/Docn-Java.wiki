@@ -52,4 +52,15 @@ The introduction of lambdas required coordinated changes in the language, librar
 * The streams library and the integration of the collections library with streams.
 
 * Lambda functions are implemented using the invokedynamic instruction introduced in Java 7.
+* Type inference has also been strengthened in Java 8
 
+EX: 
+<pre><code>
+@FunctionalInterface
+interface LambdaFunction {
+   default void call(int a) {
+    	//default implementation goes here
+    }
+    void tmp(int a); //abstract method 
+}
+</code></pre>
