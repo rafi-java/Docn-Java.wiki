@@ -129,3 +129,52 @@ It is through the `single abstract method inside the LambdaFunction interface: *
 
 * The next statement `lambdaFunction.call(); invokes the lambda function`. As a result of this function call, “Hello world” is printed on the console.
 
+# EXAMPLE CODE SNIPPETS
+
+
+_**OLD STYLE**_
+<pre><code>public class LambdaDemo {
+    public void printSomething(String something) {
+        System.out.println(something);
+    }
+    public static void main(String[] args) {
+        LambdaDemo demo = new LambdaDemo();
+        String something = "I am learning Lambda";
+        demo.printSomething(something);
+    }
+} </code></pre>
+
+_**INTERMEDIATE STYLE**_
+<pre><code>public class LambdaDemo {
+    interface Printer {
+        void print(String val);
+    }
+    public void printSomething(String something, Printer printer) {
+        printer.print(something);
+    }
+}
+
+public static void main(String[] args) {
+    LambdaDemo demo = new LambdaDemo();
+    String something = "I am using a Functional interface";
+    Printer printer = new Printer() {
+        @Override
+        public void print(String val) {
+            System.out.println(val);
+        }
+    };
+    demo.printSomething(something, printer);
+}
+ </code></pre>
+
+_**LAMDA STYLE**_
+<pre><code>public static void main(String[] args) {
+    LambdaDemo demo = new LambdaDemo();
+    String something = "I am learning Lambda";
+    /**/
+    Printer printer = (String toPrint)->{System.out.println(toPrint);};
+    /**/
+    demo.printSomething(something, printer);
+} </code></pre>
+
+> Lambda expressions are used primarily to define inline implementation of a functional interface.
