@@ -40,20 +40,6 @@ interface EqualsInterface {
 }
 </code></pre>
 
-# Lambda Functions (also known as closures)
-
-Lambdas enabled library writers to create parallel algorithms in the library to exploit inherent parallelism in the modern hardware
-
-## Lambda Function Related Changes in Java 8
-The introduction of lambdas required coordinated changes in the language, library, and the VM implementation:
-
-* The arrow operator (“->”) for defining lambda functions, the double colon operator (“::”) used for method references, and the default keyword.
-
-* The streams library and the integration of the collections library with streams.
-
-* Lambda functions are implemented using the invokedynamic instruction introduced in Java 7.
-* Type inference has also been strengthened in Java 8
-
 EX: 
 <pre><code>
 @FunctionalInterface
@@ -73,3 +59,41 @@ interface LambdaFunction {
         lambdaFunction.call(2);
     }
 </code></pre>
+
+# Lambda Functions (also known as closures)
+
+Lambdas enabled library writers to create parallel algorithms in the library to exploit inherent parallelism in the modern hardware
+
+## Lambda Function Related Changes in Java 8
+The introduction of lambdas required coordinated changes in the language, library, and the VM implementation:
+
+* The arrow operator (“->”) for defining lambda functions, the double colon operator (“::”) used for method references, and the default keyword.
+
+* The streams library and the integration of the collections library with streams.
+
+* Lambda functions are implemented using the invokedynamic instruction introduced in Java 7.
+* Type inference has also been strengthened in Java 8
+
+
+### Lamda Function Defnition
+
+A lambda function consists of optional parameters, the arrow token, and the body:
+
+LambdaParameters -> LambdaBody
+
+* LambdaParameters are parameters to the lambda function passed within opening parenthesis "(" and closing parenthesis ")". When more than one parameter is passed, they are separated by commas.
+
+* To support lambdas, Java has introduced a new operator “->”, also known as lambda operator or arrow operator. This arrow operator is required because we need to syntactically separate the parameter from the body. 
+
+* LambdaBody can be an expression or a block. The body could consist of single statement (in that case no explicit curly braces defining a block are required); such a lambda body is known as  an "expression lambda." If there are many statements in a lambda body, they need to be in a block of code; such a lambda body is known as "block lambda."
+
+### Type Inference
+The compiler performs type inference for lambda expressions:
+
+* The compiler infers the types of the parameters if you do not specify the parameter types in a lambda function definition. When you specify the type of parameters, you need to either specify all or none, or else you will get a compiler error.
+
+* You can omit the parenthesis if there is only one parameter. But in this case, you cannot provide the type explicitly. You should leave it to the compiler to infer the type of that single parameter.
+
+* The return type of the lambda function is inferred from the body. If any of the code in the lambda returns a value, then all the paths should return a value, or else you will get a compiler error.
+
+
