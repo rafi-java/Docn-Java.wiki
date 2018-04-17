@@ -1,1 +1,1 @@
-Welcome to the Docn-Java wiki!
+Repository initially captures all concepts related to new features in Java
