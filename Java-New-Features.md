@@ -90,11 +90,11 @@ A lambda function consists of optional parameters, the arrow token, and the body
 ### Type Inference
 The compiler performs type inference for lambda expressions:
 
-* The `compiler infers the types of the parameters` if you do not specify the parameter types in a lambda function definition. When you specify the type of parameters, you need to `either specify all or none`, or else you will get a compiler error.
+* The `compiler infers the types of the parameters` if you do not specify the parameter types in a lambda function definition. When you specify the type of parameters, you need to `either specify all or none`, or else you will get a compiler error. `type will be inferred by the compiler from the formal params of the interface method`
 
 * You can `omit the parenthesis if there is only one parameter`. But in this case, you cannot provide the type explicitly. You should leave it to the compiler to infer the type of that single parameter.
 
-* The return type of the lambda function is inferred from the body. If any of the code in the lambda returns a value, then all the paths should return a value, or else you will get a compiler error.
+* The `return type of the lambda function is inferred from the bod`y. If any of the code in the lambda returns a value, then all the paths should return a value, or else you will get a compiler error.
 
 * Empty parenthesis if no params () -> {methodBody};
 
