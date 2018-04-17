@@ -193,3 +193,8 @@ Printer printer = () -> System.out.println(anyThing);
 
 * Lambda expressions enable us to have more compact code, easier to read and follow. 
 * Improves performance with multi-core processing
+
+# Inferring
+* variable passing v/s behaviour passing
+* calling already defined method v/s defining a method and passing it for calling
+
