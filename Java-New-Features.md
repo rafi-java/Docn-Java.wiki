@@ -103,3 +103,29 @@ EX:
 * `x -> x % x`
 * `() -> 7`
 * `(int arg1, int arg2) -> (arg1 + arg2) / (arg1 – arg2)`
+
+
+# How does the lambda expression relate to the functional interface LambdaFunction? 
+
+<pre><code>
+interface LambdaFunction {
+    void call();
+}
+class FirstLambda {
+    public static void main(String []args) {
+        LambdaFunction lambdaFunction = () -> System.out.println("Hello world");
+        lambdaFunction.call();
+    }
+}
+</code></pre>
+
+It is through the `single abstract method inside the LambdaFunction interface: **void call()**`. The _**signature of this abstract method and the lambda expression must match**_:
+
+* The `lambda expression has ()` indicating it has no parameters—it matches with the `call method that takes no parameters`.
+
+* The statement System.out.println("Hello world") is the `body of the lambda expression`. This body `serves as an implementation of the lambda function. `
+
+* There is no return statement in this lambda expression body and hence the compiler infers the return type of this expression as the void type—that matches with the return type of the call method.
+
+* The next statement `lambdaFunction.call(); invokes the lambda function`. As a result of this function call, “Hello world” is printed on the console.
+
