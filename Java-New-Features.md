@@ -9,17 +9,13 @@ It is a recommended practice to provide @FunctionalInterface to functional inter
 
 Note: Functional interfaces can take generic parameters, as in the Comparator<T> and Callable<T> interfaces in the above examples.
 
-`@FunctionalInterface
+`
+ @FunctionalInterface
   public interface IntConsumer {
-
      void accept(int value);
-
      default IntConsumer andThen(IntConsumer after) {
-
         Objects.requireNonNull(after);
-
         return (int t) -> { accept(t); after.accept(t); };
-
      }
-
-}`
+  }
+`
