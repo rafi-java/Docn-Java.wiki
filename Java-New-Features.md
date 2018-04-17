@@ -177,4 +177,9 @@ _**LAMDA STYLE**_
     demo.printSomething(something, printer);
 } </code></pre>
 
-> Lambda expressions are used primarily to define inline implementation of a functional interface.
+
+***
+
+**`> Lambda expressions are used primarily to define inline implementation of a functional interface.`**
+***
+
