@@ -64,3 +64,11 @@ interface LambdaFunction {
     void tmp(int a); //abstract method 
 }
 </code></pre>
+//
+<pre><code>
+   public static void lamda() {
+        LambdaFunction lambdaFunction = (int a) -> System.out.println("Hello world: "+ a);
+        //LambdaFunction lambdaFunction = () -> System.out.println("Hello world");
+        lambdaFunction.call(2);
+    }
+</code></pre>
