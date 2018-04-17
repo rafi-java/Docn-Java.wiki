@@ -1,6 +1,6 @@
 Repository initially captures all concepts related to new features in Java
 
-## Functional Interfaces
+# Functional Interfaces
 A functional interface specifies only one abstract method. Since functional interfaces specify only one abstract method, they are sometimes known as Single Abstract Method (SAM) types or interfaces.
 
 However, it may have any number of default or static methods defined in it
@@ -40,4 +40,16 @@ interface EqualsInterface {
 }
 </code></pre>
 
-## Lambda Functions
+# Lambda Functions (also known as closures)
+
+Lambdas enabled library writers to create parallel algorithms in the library to exploit inherent parallelism in the modern hardware
+
+## Lambda Function Related Changes in Java 8
+The introduction of lambdas required coordinated changes in the language, library, and the VM implementation:
+
+* The arrow operator (“->”) for defining lambda functions, the double colon operator (“::”) used for method references, and the default keyword.
+
+* The streams library and the integration of the collections library with streams.
+
+* Lambda functions are implemented using the invokedynamic instruction introduced in Java 7.
+
