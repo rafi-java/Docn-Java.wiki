@@ -11,9 +11,15 @@ Note: Functional interfaces can take generic parameters, as in the Comparator<T>
 
 `@FunctionalInterface
   public interface IntConsumer {
+
      void accept(int value);
+
      default IntConsumer andThen(IntConsumer after) {
+
         Objects.requireNonNull(after);
+
         return (int t) -> { accept(t); after.accept(t); };
+
      }
+
 }`
