@@ -175,7 +175,14 @@ _**LAMDA STYLE**_
     Printer printer = (String toPrint)->{System.out.println(toPrint);};
     /**/
     demo.printSomething(something, printer);
-} </code></pre>
+
+    /**/ more concise
+    // demo.printSomething(something, toPrint -> System.out.println(toPrint));
+} 
+
+</code></pre>
+
+
 
 ### Variants
 Printer printer = (String toPrint)->{System.out.println(toPrint);};
