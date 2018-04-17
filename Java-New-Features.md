@@ -183,3 +183,7 @@ _**LAMDA STYLE**_
 **`> Lambda expressions are used primarily to define inline implementation of a functional interface.`**
 ***
 
+# Why Use Lambda Expressions
+
+* Lambda expressions enable us to have more compact code, easier to read and follow. 
+* Improves performance with multi-core processing
