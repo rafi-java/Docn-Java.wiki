@@ -125,7 +125,7 @@ It is through the `single abstract method inside the LambdaFunction interface: *
 
 * The statement System.out.println("Hello world") is the `body of the lambda expression`. This body `serves as an implementation of the lambda function. `
 
-* There is no return statement in this lambda expression body and hence the compiler infers the return type of this expression as the void type—that matches with the return type of the call method.
+* There is `no return statement in this lambda expression body` and hence the `compiler infers the return type of this expression as the void type`—that matches with the return type of the call method.
 
 * The next statement `lambdaFunction.call(); invokes the lambda function`. As a result of this function call, “Hello world” is printed on the console.
 
