@@ -1,3 +1,42 @@
+# Optional 
+Optional acts as a container. It holds the reference and provides a method to test whether the reference inside is present or absent.
+
+* use the Optional.of() method, which creates a new Optional object with the value passed in the 'of' method as a parameter. 
+
+* If the value is not found or it is null that is passed into 'of', return an empty Optional that does not contain anything. `Don't say it contains a null — empty represents that the value is absent. `
+
+* This way, we say to the caller that our method may give you a result that does not contain anything, so prepare for it.
+
+## Code Example 
+    public class OptionalTest {
+    private static List <String> nameList = new ArrayList <String> ();
+    static {
+        nameList.add("Shamik");
+        nameList.add("Samir");
+        nameList.add("Swastika");
+    }
+***
+    /**/
+    /*public String findName(String nameToFind){
+    return nameList.contains(nameToFind)?nameList.get(nameList.indexOf(nameToFind)):null;
+    }*/
+
+    public Optional <String> findName(String nameToFind) {
+       return nameList.contains(nameToFind) ? Optional.of(nameList.get(nameList.indexOf(nameToFind))) : Optional.empty();
+    }
+***
+
+    public static void main(String[] args) {
+        OptionalTest test = new OptionalTest();
+        Optional <String> searchedName = test.findName("Mayukh");
+        if (searchedName.isPresent()) {
+            System.out.println("HI," + searchedName.get());
+        } else {
+            System.out.println("Name not found");
+        }
+    }
+   }
+
 # Making Code Readable With Optional
 
     ((ApiResponseSet)Iterables.getLast(((ApiResponseList)clientApi.ascan.scans()).getItems())).getAttribute("id");
