@@ -13,14 +13,14 @@ Note: Functional interfaces can take generic parameters, as in the Comparator<T>
  @FunctionalInterface
 > 
   public interface IntConsumer {
->      void accept(int value);
+     void accept(int value);
      default IntConsumer andThen(IntConsumer after) {
         Objects.requireNonNull(after);
         return (int t) -> { accept(t); after.accept(t); };
      }
   }
 `
-
+> 
 ## Methods From Object Class in Functional Interfaces
 According to the Java Language Specification (version 8.0), “interfaces do not inherit from Object, but rather implicitly declare many of the same methods as Object.” If you provide an abstract method from Object class in the interface, it still remains a functional interface.
 For example, consider the Comparator interface that declares two abstract methods:
