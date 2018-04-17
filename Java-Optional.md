@@ -7,6 +7,9 @@ Optional acts as a container. It holds the reference and provides a method to te
 
 * This way, we say to the caller that our method may give you a result that does not contain anything, so prepare for it.
 
+* if(Optional.ispresent()) `if the caller forgets to do that check, it gives you a NoSuchElement exception.`
+
+
 ## Code Example 
     public class OptionalTest {
     private static List <String> nameList = new ArrayList <String> ();
@@ -36,6 +39,7 @@ Optional acts as a container. It holds the reference and provides a method to te
         }
     }
    }
+
 
 # Making Code Readable With Optional
 
