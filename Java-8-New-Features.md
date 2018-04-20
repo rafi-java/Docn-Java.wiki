@@ -7,6 +7,8 @@ REF: https://dzone.com/articles/jλvλ-8-a-comprehensive-look
 
 
 # Functional Interfaces
+In one line, "**In functional programming, all computation is carried out through the execution of (mathematical) functions.**" These (mathematical) `functions have the characteristic property of not changing any state and only operating on inputs`, i.e there is `no side-effect` on their execution.
+
 A functional interface specifies only one abstract method. Since functional interfaces specify only one abstract method, they are sometimes known as Single Abstract Method (SAM) types or interfaces.
 
 However, it may have any number of default or static methods defined in it
