@@ -3,6 +3,8 @@ Repository initially captures all concepts related to new features in Java
 # Key Features
 
 ![java8](https://dzone.com/storage/temp/8437303-java-8-features-vertical.png)
+REF: https://dzone.com/articles/jλvλ-8-a-comprehensive-look
+
 
 # Functional Interfaces
 A functional interface specifies only one abstract method. Since functional interfaces specify only one abstract method, they are sometimes known as Single Abstract Method (SAM) types or interfaces.
